@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css</title>
+    <link rel="stylesheet" href="style.css ">
+</head>
+<body>
+ <h1 class="name ">Alina's Collection Brand  </h1>   
+<DIV class="DIV1"></DIV>
+ <h3 class="web "> Best Collection For you </h3>
+ <div class="div3"></div>
+ <hr style="margin: 0%; color: bisque;">
+ <div class="aaa"></div>
+ 
+ 
+ <p class="lorem ">Discover the latest trends in womens
+fashion with Alina Collection. From casual wear to elegant
+party dresses our designs combine comfort style, and quality.
+Perfect for every occasion made with care to make you feel confident and beautiful.
+ </p>
+ <div class="div2"></div>
+   <br>
+   
+   <br>
+<button class="button1 "> Home&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp; </button>	&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;
+<button class="button2">About&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp; </button>&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<button class="button3">project&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;</button>&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<button class="button4">services&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;</button>&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<button class="button5">Other &nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;</button>&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<button class="button6">Contact&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;&nbsp;	&nbsp;&nbsp;</button>
+<br> 
+<br>
+<table border="1">
+   <tr>
+    <td>
+        <img class="dresses" src="./b2578812-6a46-45a4-a50f-20b61eac04f7.jpg" alt=" drees">
+    <br>
+    <h3>lawn 2pic drees</h3>
+    <h4>SALE Price: Rs.1850</h4>
+    <p>PRESENTS*
+SALE SALE SALE<br>
+❄️ WINTER COLLECTION ❄️<br>
+💯 ORIGINAL BRAND STOCK<br>
+2PCS(SHIRT TROUSER) KHADDAR COLLECTION<br>
+
+BRAND:<br>
+KHAADI<br>
+CoCo by Lenmain<br>
+RIWAYAT<br>
+*KESERIY</p>
+    </td>
+    <td>
+        <img src="./0559dcf5-7454-4d1c-84c3-83fa3297722f.jpg" alt="dresses" class="drees1">
+        <br>
+    <h3>lawn 2pic drees</h3>
+    <h4>SALE Price: Rs.1850</h4>
+    <p>PRESENTS*
+SALE SALE SALE<br>
+❄️ WINTER COLLECTION ❄️<br>
+💯 ORIGINAL BRAND STOCK<br>
+2PCS(SHIRT TROUSER) KHADDAR COLLECTION<br>
+
+BRAND:<br>
+KHAADI<br>
+CoCo by Lenmain<br>
+RIWAYAT<br>
+*KESERIY</p>
+    </td>
+    <td>
+        <img src="./3e91670c-bb33-47eb-8bb3-5263b87e6ecb.jpg" alt="drees" class="drees2">
+            <br>
+    <h3>lawn 2pic drees</h3>
+    <h4>SALE Price: Rs.1850</h4>
+    <p>PRESENTS*
+SALE SALE SALE<br>
+❄️ WINTER COLLECTION ❄️<br>
+💯 ORIGINAL BRAND STOCK<br>
+2PCS(SHIRT TROUSER) KHADDAR COLLECTION<br>
+
+BRAND:<br>
+KHAADI<br>
+CoCo by Lenmain<br>
+RIWAYAT<br>
+*KESERIY</p>
+    </td>
+      </tr> 
+      <tr>
+    <td>
+        <img src="./2528baa1-6047-44c3-bca5-d2cc29e2b1bc.jpg" alt="fork " class="drees3">
+        <h3> Pearls Valvet frock</h3>
+        <h4>Price : 1500/</h4>
+        <p>Fabric : Valvet
+
+
+Medium size<br>
+Frock Length : 52 <br>
+Chest size : 20 <br>
+
+Large size <br>
+Frock Length: 52 <br>
+Chest size : 22</p>
+    </td>
+    <td>
+        <img src="./aaa8e243-1c57-40cf-bba0-940173fb0800.jpg" alt="fork " class="drees4">
+        <h3> Pearls Valvet frock</h3>
+        <h4>Price : 1500/</h4>
+        <p>Fabric : Valvet
+
+
+Medium size<br>
+Frock Length : 52 <br>
+Chest size : 20 <br>
+
+Large size <br>
+Frock Length: 52 <br>
+Chest size : 22</p>
+    </td>
+    <td>
+        <img src="./f4d9cfab-bc07-4acc-845c-e28ebbfedf63.jpg" alt="fork" class="dree5">
+        <h3> Pearls Valvet frock</h3>
+        <h4>Price : 1500/</h4>
+        <p>Fabric : Valvet
+
+
+Medium size<br>
+Frock Length : 52 <br>
+Chest size : 20 <br>
+
+Large size <br>
+Frock Length: 52 <br>
+Chest size : 22</p>
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="./7f7416d7-4aa1-41b5-af7c-cedaacdc9bb4 (1).jpg" alt="abaya" class="abaya ">
+        <h3>Saudi Jilbab</h3>
+        <h4>*Whole sale Rate 3650*</h4>
+        Saudi Jilbab — Premium quality Nida fabric mein stitched,<br> full-length modest wear with graceful fall & comfortable daily use.<br>
+Saudi jalbab abaya<br>
+
+3 color available <br>
+,brown,green,navy<br>
+
+Fabric premium nida<br>
+
+Free size <br>
+Length 58<br>
+Naqab include
+    </td>
+    <td> <img src="./5e5c951d-9cbb-442d-8e62-5d44392281a9.jpg" alt="abaya" class="abaya2 ">
+        <h3>Saudi Jilbab</h3>
+        <h4>*Whole sale Rate 3650*</h4>
+        Saudi Jilbab — Premium quality Nida fabric mein stitched,<br> full-length modest wear with graceful fall & comfortable daily use.<br>
+Saudi jalbab abaya<br>
+
+3 color available <br>
+,brown,green,navy<br>
+
+Fabric premium nida<br>
+
+Free size <br>
+Length 58<br>
+Naqab include</td> 
+ <td> <img src="./7c0760f8-1699-42ef-bac8-b42b66e1c9f0.jpg" alt="abaya" class="abaya3">
+        <h3>Saudi Jilbab</h3>
+        <h4>*Whole sale Rate 3650*</h4>
+        Saudi Jilbab — Premium quality Nida fabric mein stitched,<br> full-length modest wear with graceful fall & comfortable daily use.<br>
+Saudi jalbab abaya<br>
+
+3 color available <br>
+,brown,green,navy<br>
+
+Fabric premium nida<br>
+
+Free size <br>
+Length 58<br>
+Naqab include</td>
+</tr>
+<tr>
+    <td>
+        <img src="./4ba1b78c-0c6c-4865-82c3-fcbae0084b71.jpg" alt="baby drees" class="baby ">
+        <h3>Kids collection</h3>
+        <h4>Price  1200</h4>**Article name *
+Kids track suit <br> 
+
+Size<br>  
+3 to 4 year small<br>
+5 to 6 year medium<br>
+7 to 8 year large <br>
+9 to 10 year xl<br> 
+
+Fabric<br>
+Jersy<br>
+
+    </td>
+     <td>
+        <img src="./39f15e41-805d-482a-8924-9532ae2262fa.jpg" alt="baby drees" class="baby1 ">
+        <h3>Kids collection</h3>
+        <h4>Price  1200</h4>**Article name *
+Kids track suit <br> 
+
+Size<br>  
+3 to 4 year small<br>
+5 to 6 year medium<br>
+7 to 8 year large <br>
+9 to 10 year xl<br> 
+
+Fabric<br>
+Jersy<br>
+     </td>
+      <td>
+        <img src="./58d0df3c-8abb-4ce5-b532-ffc136eb1d67.jpg" alt="baby drees" class="baby2 ">
+        <h3>Kids collection</h3>
+        <h4>Price  1200</h4>**Article name *
+Kids track suit <br> 
+
+Size<br>  
+3 to 4 year small<br>
+5 to 6 year medium<br>
+7 to 8 year large <br>
+9 to 10 year xl<br> 
+
+Fabric<br>
+Jersy<br>
+     </td>
+</tr>
+<tr>
+    <td>
+<img src="./b0e78cc2-002d-4597-b1b4-469f1cbc7c85.jpg" alt="saree" class="saree1">
+<h3>Silk saree</h3>
+<h4>Price: Rs2000/-</h4>
+<p>Silk saree<br>
+(Blouse , petticoat & 7 yards stiched saree ) <br>
+
+Size Measurement: <br>
+Blouse <br>
+Chest size : 20/21 <br>
+Blouse Length : 20 <br>
+Blouse Stuff : Silk <br>
+
+Petticoat <br>
+Length : 37 <br>
+Stuff :  Silk  <br>
+
+7 YARDS SAREE <br>
+Stuff : Silk <br>
+</p>
+</td>
+   <td>
+<img src="./70d08a07-a7c4-423f-bca5-cf7531b6483f.jpg" alt="saree" class="saree2">
+<h3>Silk saree</h3>
+<h4>Price: Rs2000/-</h4>
+<p>Silk saree<br>
+(Blouse , petticoat & 7 yards stiched saree ) <br>
+
+Size Measurement: <br>
+Blouse <br>
+Chest size : 20/21 <br>
+Blouse Length : 20 <br>
+Blouse Stuff : Silk <br>
+
+Petticoat <br>
+Length : 37 <br>
+Stuff :  Silk  <br>
+
+7 YARDS SAREE <br>
+Stuff : Silk <br>
+</p>
+</td>
+   <td>
+<img src="./a1f328cc-2900-457f-8c1f-23a1bbf6324c.jpg" alt="saree" class="saree3">
+<h3>Silk saree</h3>
+<h4>Price: Rs2000/-</h4>
+<p>Silk saree<br>
+(Blouse , petticoat & 7 yards stiched saree ) <br>
+
+Size Measurement: <br>
+Blouse <br>
+Chest size : 20/21 <br>
+Blouse Length : 20 <br>
+Blouse Stuff : Silk <br>
+
+Petticoat <br>
+Length : 37 <br>
+Stuff :  Silk  <br>
+
+7 YARDS SAREE <br>
+Stuff : Silk <br>
+</p>
+</td>
+</tr>
+<tr>
+    <td>
+        <img src="./f478a4b0-4f46-4a82-bd58-27a1caa57fa3.jpg" alt=" saree" class="sss">
+        <h3>Saree Arrival 😍</h3>
+        <h4>Price Rs: 2500/-</h4>
+        <p>Multi Embroidery Blouse with Petticoat and Pearls Attached Saree <br>
+
+Size Measurements  <br>
+Blouse <br>
+Chest 20/ 21 <br>
+Length 17/ 18 <br>
+Stuff Silk <br>
+
+Petticoat Length 37/38 <br>
+Stuff Silk <br>
+
+Pearls Attached Saree <br>
+Stuff Chiffon </p>
+    </td>
+     <td>
+        <img src="./0ce10c67-07dc-4e98-ab5a-4c07c37a408a.jpg" alt=" saree" class="sss1">
+        <h3>Saree Arrival 😍</h3>
+        <h4>Price Rs: 2500/-</h4>
+        <p>Multi Embroidery Blouse with Petticoat and Pearls Attached Saree <br>
+
+Size Measurements  <br>
+Blouse <br>
+Chest 20/ 21 <br>
+Length 17/ 18 <br>
+Stuff Silk <br>
+
+Petticoat Length 37/38 <br>
+Stuff Silk <br>
+
+Pearls Attached Saree <br>
+Stuff Chiffon </p>
+    </td>
+    <td>
+        <img src="./0e86073f-5f04-418c-8d33-cd36d5a309b6.jpg" alt=" saree" class="sss2">
+        <h3>Saree Arrival 😍</h3>
+        <h4>Price Rs: 2500/-</h4>
+        <p>Multi Embroidery Blouse with Petticoat and Pearls Attached Saree <br>
+
+Size Measurements  <br>
+Blouse <br>
+Chest 20/ 21 <br>
+Length 17/ 18 <br>
+Stuff Silk <br>
+
+Petticoat Length 37/38 <br>
+Stuff Silk <br>
+
+Pearls Attached Saree <br>
+Stuff Chiffon </p>
+    </td>
+</tr>
+
+</table>
+        
+
+</body>
+</html
+css
+.name{
+    background-color:#F778A1; color: aliceblue;text-align: center;font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;margin: 0%;
+}
+.DIV1{
+    background: #F778A1; height: 20px;
+  background-color:#F778A1 ;
+}
+.web{
+    background-color:#F778A1 ; color: aliceblue;text-align: center;font-family: Arial, Helvetica, sans-serif;margin: 0%;
+}
+.div3{ background:#F778A1; height: 20px;
+  background-color: #F778A1;
+}
+
+
+.aaa{background:#F778A1; height: 20px;
+  background-color:#F778A1;
+    
+}
+.lorem{
+    background-color:#F778A1 ;color: aliceblue;text-align: center;font-family: Arial, Helvetica, sans-serif;margin: 0%;
+}
+.div2{
+      background: #F778A1; height: 20px;
+  background-color:#F778A1 ;
+}
+
+  
+  .button1{
+    color: rgb(0, 0, 0);background-color: rgb(255, 255, 255); border-color: aliceblue;
+  }
+  .button2{
+    color: rgb(0, 0, 0);background-color: rgb(255, 255, 255); border-color: aliceblue;
+  }
+  .button3{
+    color: rgb(0, 0, 0);background-color: rgb(255, 255, 255); border-color: aliceblue;
+  }
+  .button4{
+    color: rgb(0, 0, 0);background-color: rgb(255, 255, 255); border-color: aliceblue;
+  }
+  .button5{
+    color: rgb(0, 0, 0);background-color: rgb(255, 255, 255); border-color: aliceblue;
+  }
+  .button6{
+    color: rgb(0, 0, 0);background-color: rgb(255, 255, 255); border-color: aliceblue;
+  }
+  .dresses{
+ max-height: 400px;max-width:435;
+  }
+  .drees1{
+     max-height: 400px;max-width:435 ;margin: 0%;
+  }
+  .drees2{
+    max-height: 400px;max-width:435 ;margin: 0%;
+  }
+  .drees3{
+     max-height: 400px;max-width:435 ;margin: 0%;
+  }
+  .drees4{
+     max-height: 400px;max-width:435 ;margin: 0%;
+  }
+   .dree5{
+     max-height: 400px;max-width:435 ;margin: 0%;
+  }
+  .abaya{
+     max-height: 400px;max-width:435 ;margin: 0%;
+  }
+   .abaya2{
+      max-height: 400px;max-width:435 ;margin: 0%;
+  }
+.abaya3{
+      max-height: 400px;max-width:435 ;
+  }
+  .baby{
+     max-height: 400px;max-width:435 ;
+  }
+  .baby1{
+     max-height: 400px;max-width:435 ;
+  }
+  .baby2{
+      max-height: 400px;max-width:435 ;
+  }
+.saree1{
+  max-height: 400px;max-width:435 ;
+}
+.saree2{
+  max-height: 400px;max-width:435 ;
+}
+.saree3{
+  max-height: 400px;max-width:435 ;
+}
+.sss{
+  max-height: 400px;max-width:435 ;
+}
+.sss1{
+  max-height: 400px;max-width:435 ;
+}
+.sss2{
+  max-height: 400px;max-width:435 ;
+}
+div{
+ display: flex;
+  gap: 18px;
+ border: none;
+ margin: 30px;
+  background: linear-gradient(to bottom, #7F5217, #E8ADAA);
+  background: none;
+  background-color: transparent;
+}
+  <div class="div"> </div>
+  <button > Home</button>
+  <button > About Us</button>
+  <button > Flavors</button>
+  <button >PRODUCT </button>
+  <button >CONTECT </button>
+  
+
+
+
+
+
+  code 
+   <div class="colour"> 
+
+    <img src="./download.png" alt=" coffe " class="coffe1 ">
+    <div class="hp">
+    <h1 >Enjoy The Most Delicious Coffee</h1>
+    <p >Lorem ipsum dolor sit amet, consectetur adipiscing elit,<br> sed do eiusmod tempor incididunt ut labore et dolore magna aliqua</p>
+</div>
+
+       <button class="button2" >Explore</button>
+       
+      <button class="button1">Order Now</button>
+       
+  </div>
+
+
+
+  css 
+  .colour{
+    background-color: #CB6D51;
+     margin: 20px;
+   float: none;
+   
+
+}
+.coffe1{
+
+    background-color: #CB6D51;
+    
+    float: none;
+    flex-wrap: wrap;
+    display: flex;
+   
+    
+    width: 60px;
+    height: 60px;
+     margin: 10px;
+}
+.hp{
+    
+    color: aliceblue;
+   height: 130px;
+    font-family: Arial, Helvetica, sans-serif;
+text-align: center;
+ 
+ 
+   
+ 
+   
+    
+}
+
+     
+
+
+
+ .button2{
+   background: transparent; 
+   border-color: transparent;
+display: inline-block;
+   color: aliceblue;
+   
+    margin-right: 20px;
+    padding: 12px 20px ;
+    border: 2px solid white;
+text-align: center;
+
+  
+
+}
+
+.button1{
+   background: transparent; 
+   border-color: transparent;
+   color: aliceblue;
+    display: inline-block;
+    margin-right: 20px;
+    padding: 12px 20px ;
+    border: 2px solid white;
+    text-align: center;
+
+  
+
+}
+.calculator{
+    display: grid;
+    grid-template-columns:repeat(4 1fr ) ;
+    gap: 5px ;
+    padding: 10px;
+
+}
+.calculator div{
+    
+}
+<div class=" calculator">
+    <div class="screen"> 0</div>
+    <button class="item1"> Ac</button>
+    <button>/</button>
+    <button>x</button>
+    <button>7</button>
+    <button>8</button>
+    <button>9</button>
+    <button>-</button>
+    <button>4</button>
+    <button>5</button>
+    <button>6</button>
+    <button>+</button>
+    <button>1</button>
+    <button>2</button>
+    <button>3</button>
+    <button class="item2">=</button>
+    <button class="item3">0</button>
+    <button>.</button>
+
+ 12 /2 /2026
+ <div class=" calculator" >
+    <div class="screen" class="aa"> 0</div>
+    <button class="item1"> Ac</button>
+    <button class="aa ">/</button>
+    <button class="aa">x</button>
+    <button class="aa">7</button>
+    <button class="aa">8</button>
+    <button class="aa">9</button>
+    <button class="aa">-</button>
+    <button class="aa">4</button>
+    <button class="aa">5</button>
+    <button class="aa">6</button>
+    <button class="aa">+</button>
+    <button class="aa">1</button>
+    <button class="aa">2</button>
+    <button class="aa">3</button>
+    <button class="item2">=</button>
+    <button class="item3">0</button>
+    <button class="aa">.</button>
+    
+
+ </div>
+ 12/2/2026 css file
+ .calculator{
+    display: grid;
+    grid-template-columns:repeat(4 1fr ) ;
+    gap: 2px ;
+    padding: 10px;
+    background-color: black;
+    margin: 50px auto ;
+    width: 500px;
+    height: 500px;
+
+}
+.calculator div{
+    
+    padding: 20PX;
+    text-align: center;
+    
+    
+ border:1px solid  #222;
+ 
+ 
+
+}
+.screen{
+    grid-column: span 4;
+    background-color: black;
+
+    padding: 20px;
+    font-size: 25px;
+border: 1px solid #222;
+    color: white;
+    margin: 10px;
+}
+.item1{
+    grid-column: 2 span;
+    background: red;
+    font-size: xx-large;
+    
+    
+}
+.item2{
+    grid-row: 2 span;
+    background: rgb(11, 75, 117);
+    font-size: xx-large;
+    color: rgb(250, 246, 240);
+   
+}
+.item3{
+    grid-column: 2 span;
+    font-size: xx-large;
+    
+    color: rgb(247, 247, 247);
+     background: rgb(71, 68, 68);
+}
+.aa{
+    font-size: xx-large;
+    color: aliceblue;
+    background: rgb(71, 68, 68);
+}
+
+
+
+
+17/2/2026
+ <div class="hero ">
+<div class="nav">
+    <img src="./download.png" alt="logo" class="logo">
+
+<button class="button"> Home  </button>
+<button class="button"> About  </button>
+<button class="button"> Menu</button>
+<button class="button"> Contect </button>
+<button class="button"> gallery </button>
+<button class="button">Equipment </button>
+
+
+
+    </div>
+    <div class="hp"> 
+      <h1>Coffee Heaven</h1>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor <br> incididunt ut labore et dolore magna aliqua atin script and its variants, and</p>
+      <div class="aaa">
+     <button class="button 1"> Book Now</button>
+     <button class="button1">View Menu </button>
+      </div>
+    </div>
+  </div>
+ <br>
+ <br>
+ <div class="div ">
+  <div class="card ">
+   <img src="./1_hbiwY6OezAJe_sErow97jw.jpg" alt=" coffe img" class="img ">
+   <img src="./images (24).jpg" alt=" coffe img " class="img2">
+  </div>
+
+ </div>
+ </body>
+ </html>
+
+
+
+
+ css.hero{
+    position: relative;
+    height: 500px;
+    width: 100%;
+ background:url("cotswold_blog_1300_x_750_px_1_00390d1a-31e1-4c68-8191-4126807830f9.webp") center/cover no-repeat;
+ display: flex;
+ justify-content: center;
+ flex-direction: column;
+ align-items: center;
+padding: 0px;
+
+}
+.nav{
+position: absolute;
+top:0%;
+left : 0;
+width: 100%;
+
+box-sizing: border-box;
+padding: 5px 10px;
+align-items: center;
+object-fit: cover;
+display: flex;
+justify-content: space-between;
+z-index: 10;
+}
+.button{
+  position: relative;
+  background-color: transparent;
+  border-radius: 5px;
+  border: solid 2px rgb(236, 195, 142);
+  color:#513B1C;
+  font-size: medium;
+  padding: 4px 10px;
+
+ 
+  
+}
+.logo{
+  
+ width: 60px;
+  height: 60px;
+  
+
+ 
+  
+}
+.hp{
+ font-size: xx-large;
+ color: rgb(231, 189, 133);
+ font-family: Arial, Helvetica, sans-serif;
+ 
+}
+ .button1{
+   
+  
+  background-color: transparent;
+  border-radius: 5px;
+  border: solid 2px  rgb(233, 200, 157);
+  color:#513B1C;
+  font-size: medium;
+  padding: 4px 10px;
+
+ }
+ .div{
+    position: absolute;
+    height: 500px;
+    width: 100%;
+    background:url( "Untitled design (3).png" )  center/cover no-repeat ;
+    display: flex;
+ justify-content: center;
+ flex-direction: column;
+ align-items: center;
+padding: 0px;
+ }
+ .card{
+ position: absolute;
+bottom: 40px;
+left :0 ;
+width: 100%;
+
+box-sizing: border-box;
+padding: 5px 10px;
+align-items: center;
+object-fit: cover;
+display: flex;
+justify-content: space-between;
+z-index: 10;
+ }
+ .img{
+   width: 200px;
+  height: 200px;
+ }
+ .img2{
+   width: 200px;
+  height: 200px;
+ }
+
+
+
+
+
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+ </head>
+ <body  >
+<div class="hero ">
+  
+    <h1 class="sofa"> Sofa</h1>
+    <div class="nav">
+    <button class="button"> Home </button>
+    <button class="button"> About </button>
+    <button class="button"> Collection</button>
+    <button class="button"> New artical </button>
+    <button class="button"> Contect </button>
+  </div>
+  
+<img src="./Hendrix_50.2_Velvet_Loveseat.webp" alt="sofa" class="img">
+<div class="bottem">
+  
+  <div class="hp">
+    <h1 class="heading">DISCOVER YOUR <br> INNER PICASSO.</h1>
+    <p class="p">Lorem, ipsum dolor sit amet consectetur adipisicing elit. <br> Ad deleniti neque vel. Modi veritatis debitis sed repellendus assumenda sunt, <br> obcaecati natus atque corrupti, saepe tenetur voluptatum, deserunt quaerat veniam fuga.</p>
+    <div class="btn">
+      <button class="btn1"> Buy Now</button>
+      <button class="btn1">Explore</button>
+    </div>
+  </div>
+</div>
+</div>
+
+
+ </body>
+ </html>
+
+
+
+ .hero{
+  
+margin: 20px;
+display: flex;
+justify-content: center;
+width: 100%;
+height: 500px;
+padding: 0;
+}
+.nav{
+  position: absolute;
+display: flex;
+width: 100%;
+align-items: center;
+justify-content: center;
+padding: 5px 10px;
+gap: 30px;
+top: 0%;
+right: 0%;
+margin: 15px;
+}
+.button{
+position: relative;
+  border-color: transparent;
+  background-color: transparent;
+  border-radius: 5px;
+  border: solid 2px;
+  font-size: medium;
+  float: right;
+ 
+}
+.sofa{
+  position: absolute;
+ width: 100%;
+display: flex;
+justify-content: space-between;
+margin: 0;
+top: 0%;
+}
+.hr{
+ 
+  
+}
+.bottem{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+ padding: 40px 60px;
+ gap: 20px ;
+ 
+}
+.img{
+
+
+ width: 50% ;
+ border-radius: 10px;
+ height: auto;
+ border:5px  solid rgb(71, 68, 68);
+ margin-top: 10%;
+ object-fit: cover;
+ display: block;
+}
+.heading{  
+font-size: 46px ;
+color: rgb(68, 66, 66);
+ 
+}
+.p{
+  font-size: medium;
+  color: rgb(68, 66, 66);
+}
+.btn1{
+  border-color: transparent;
+  background-color: transparent;
+  border-radius: 5px;
+  border: solid 2px;
+  font-size: medium;
+}
+
+ <div class="hero">
+    <div class="nav">
+      <img src="./download (2).png" alt="logo" class="logo">
+      <button class="button1 ">Home </button>
+      <button class="button1 ">About </button>
+      <button class="button1 ">Artical </button>
+      <button class="button1 ">New Collection</button>
+      <button class="button1 "> contect </button>
+      <button  class="conect"> Contect Me </button>
+
+    </div>
+    <div class="text ">
+      <h1  class="h">WE CREATE AMAZING<br> ARCHITECTURE DESIGNS</h1>
+      <p class="p" >Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, repellendus! <br>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit, fugit! <br>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus, rem.</p>
+      <button class="button2">Oder Now</button>
+      <button class="button2">Visit now</button>
+    </div>
+    </div>

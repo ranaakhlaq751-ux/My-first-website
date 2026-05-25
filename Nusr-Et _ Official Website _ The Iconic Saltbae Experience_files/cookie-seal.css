@@ -1,0 +1,546 @@
+@-webkit-keyframes cookieseal-slide-in {
+  from {
+    bottom: -300px;
+    opacity: 0;
+  }
+  to {
+    bottom: 0;
+    opacity: 1;
+  }
+}
+@keyframes cookieseal-slide-in {
+  from {
+    bottom: -300px;
+    opacity: 0;
+  }
+  to {
+    bottom: 0;
+    opacity: 1;
+  }
+}
+@-webkit-keyframes cookieseal-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes cookieseal-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+#cookieseal-banner * {
+  all: unset;
+}
+
+
+#cookieseal-banner {
+  display: block;
+  z-index: 2147483647;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  background-color: #414042;
+  width: 100%;
+  -webkit-animation-name: cookieseal-slide-in;
+  -webkit-animation-duration: 0.4s;
+  animation-name: cookieseal-slide-in;
+  animation-duration: 0.4s;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 14px;
+  -webkit-text-size-adjust: 100%;
+  line-height: 1.5;
+  tab-size: 4;
+}
+#cookieseal-banner .cookieseal-banner-body {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  color: #fff;
+  justify-content: space-between;
+  font-size: inherit;
+  padding: 1em;
+  gap: 2em;
+}
+#cookieseal-banner .cookieseal-banner-body p {
+  flex: 2 0 0;
+  -webkit-user-select: none; /* Safari */
+  -ms-user-select: none; /* IE 10 and IE 11 */
+  user-select: none; /* Standard syntax */
+}
+#cookieseal-banner .cookieseal-banner-body a {
+  color: #fff;
+  margin: 0 0.5em;
+  font-size: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+  -webkit-user-select: none; /* Safari */
+  -ms-user-select: none; /* IE 10 and IE 11 */
+  user-select: none; /* Standard syntax */
+}
+#cookieseal-banner .cookieseal-banner-buttons {
+  display: flex;
+  flex: 1 0 0;
+  justify-content: space-between;
+  gap: 1em;
+}
+#cookieseal-banner button {
+  background-color: #ff8724;
+  border: none;
+  border-radius: 3px;
+  font: inherit;
+  font-size: inherit;
+  color: #fff;
+  font-weight: bold;
+  padding: 0.5em;
+  flex-basis: 100%;
+  overflow: hidden;
+  text-overflow: clip;
+  text-align: center;
+  cursor: pointer;
+}
+
+#cs-seal-popup {
+  display: none;
+  position: fixed;
+  z-index: 2147483647;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(0, 0, 0, 0.6);
+  -webkit-animation-name: cookieseal-fade-in;
+  -webkit-animation-duration: 0.4s;
+  animation-name: cookieseal-fade-in;
+  animation-duration: 0.4s;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 14px;
+}
+#cs-seal-popup .cs-popup-content {
+  background-color: #fefefe;
+  max-height: 90%;
+  max-width: 650px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-brand {
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #ccc;
+  background-color: #f2f2f2;
+  height: 50px;
+  justify-content: space-between;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-brand h1 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-left: 20px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-brand .cs-popup-content-brand-logo {
+  margin-right: 20px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-brand .cs-popup-content-brand-logo img {
+  height: 80px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-brand #cs-popup-close-button {
+  background: none;
+  margin-right: 10px;
+  border: none;
+  cursor: pointer;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-bottom-cookie-policy {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-top: 1px solid #ccc;
+  background-color: #f2f2f2;
+  margin: 0;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-bottom-cookie-policy p {
+  margin: 0;
+  padding: 5px 0px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-bottom-cookie-policy p a {
+  margin: 0;
+  color: #000;
+  font-size: 12px;
+  text-decoration: underline;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-bottom {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-top: 1px solid #ccc;
+  background-color: #f2f2f2;
+  min-height: 30px;
+  flex-wrap: wrap;
+  padding: 8px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-bottom p {
+  font-size: 12px;
+  margin: 5px 0;
+  flex-shrink: 1;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-bottom > div {
+  flex-shrink: 0;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-bottom button {
+  background-color: #ff8724;
+  border: none;
+  border-radius: 5px;
+  height: 35px;
+  font: inherit;
+  font-size: 13px;
+  padding: 0 20px;
+  color: #fff;
+  font-weight: bold;
+  margin-left: 10px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-bottom-end {
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid #ccc;
+  background-color: #f2f2f2;
+  min-height: 60px;
+  flex-wrap: wrap;
+  padding: 8px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-bottom-end p {
+  font-size: 12px;
+  margin: 5px 10px;
+  flex-shrink: 1;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-bottom-end > div {
+  flex-shrink: 0;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-bottom-end button {
+  background-color: #ff8724;
+  border: none;
+  border-radius: 5px;
+  height: 35px;
+  font: inherit;
+  font-size: 13px;
+  padding: 0 20px;
+  color: #fff;
+  font-weight: bold;
+  margin-left: 10px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs {
+  background-color: white;
+  width: 650px;
+  min-height: 350px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .state {
+  position: absolute;
+  left: -10000px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs {
+  display: flex;
+  justify-content: space-between;
+  background-color: white;
+  flex-direction: column;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-top-side {
+  display: flex;
+  flex-direction: row;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-bottom-side {
+  max-width: 100%;
+  width: 100%;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel {
+  max-width: 100%;
+  background-color: #fff;
+  padding: 0 20px;
+  overflow: hidden;
+  max-height: 0px;
+  flex-basis: auto;
+  display: flex;
+  flex-direction: column;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cs-popup-content-tabs-flex-tabs-panel-tab-content .cs-popup-content-tabs-flex-tabs-panel-tab-content-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cs-popup-content-tabs-flex-tabs-panel-tab-content .cs-popup-content-tabs-flex-tabs-panel-tab-content-header h1 {
+  font-size: 14px;
+  font-weight: bold;
+  width: 56%;
+  display: inline-block;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cs-popup-content-tabs-flex-tabs-panel-tab-content .cs-popup-content-tabs-flex-tabs-panel-tab-content-header .cs-popup-content-tabs-flex-tabs-panel-tab-content-header-setting {
+  display: block;
+  float: right;
+  width: 20%;
+  text-align: right;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cs-popup-content-tabs-flex-tabs-panel-tab-content .cs-popup-content-tabs-flex-tabs-panel-tab-content-header .cs-popup-content-switch {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 34px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cs-popup-content-tabs-flex-tabs-panel-tab-content .cs-popup-content-tabs-flex-tabs-panel-tab-content-header .cs-popup-content-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cs-popup-content-tabs-flex-tabs-panel-tab-content .cs-popup-content-tabs-flex-tabs-panel-tab-content-header .cs-popup-content-slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ccc;
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+  border-radius: 20px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cs-popup-content-tabs-flex-tabs-panel-tab-content .cs-popup-content-tabs-flex-tabs-panel-tab-content-header .cs-popup-content-slider:before {
+  position: absolute;
+  content: "";
+  height: 26px;
+  width: 26px;
+  left: 4px;
+  bottom: 4px;
+  background-color: white;
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+  border-radius: 26px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cs-popup-content-tabs-flex-tabs-panel-tab-content .cs-popup-content-tabs-flex-tabs-panel-tab-content-header input:checked + .cs-popup-content-slider {
+  background-color: #ff8724;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cs-popup-content-tabs-flex-tabs-panel-tab-content .cs-popup-content-tabs-flex-tabs-panel-tab-content-header input:checked + .cs-popup-content-slider:before {
+  -webkit-transform: translateX(26px);
+  -ms-transform: translateX(26px);
+  transform: translateX(26px);
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cs-popup-content-tabs-flex-tabs-panel-tab-content .cs-popup-content-tabs-flex-tabs-panel-tab-content-header input:focus + .cs-popup-content-slider {
+  box-shadow: 0 0 1px #ff8724;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cs-popup-content-tabs-flex-tabs-panel-tab-content .cs-popup-content-tabs-flex-tabs-panel-tab-content-header .cs-popup-content-tabs-flex-tabs-panel-tab-content-header-switch-title {
+  font-size: 12px;
+  font-weight: bold;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cs-popup-content-tabs-flex-tabs-panel-tab-content .cs-popup-content-tabs-flex-tabs-panel-tab-content-header .cs-popup-content-tabs-flex-tabs-panel-tab-content-header-switch-title.active {
+  color: #ff8724;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cs-popup-content-tabs-flex-tabs-panel-tab-content .cs-popup-content-tabs-flex-tabs-panel-tab-content-header .cs-popup-content-tabs-flex-tabs-panel-tab-content-header-switch-title.inactive {
+  color: #dcdcdc;
+  padding-left: 10px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cs-popup-content-tabs-flex-tabs-panel-tab-content p {
+  font-size: 13px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .details {
+  display: flex;
+  margin-bottom: 10px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cookie-definition-expire-content {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  /* Style the accordion panel. Note: hidden by default */
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cookie-definition-expire-content .accordion {
+  background-color: #eee;
+  color: #444;
+  cursor: pointer;
+  padding: 5px 10px;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  font-size: 14px;
+  width: 100%;
+  text-align: left;
+  border: none;
+  outline: none;
+  transition: 0.4s;
+  display: flex;
+  justify-content: space-between;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cookie-definition-expire-content .active,
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cookie-definition-expire-content .accordion:hover {
+  background-color: #ccc;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cookie-definition-expire-content .panel {
+  background-color: white;
+  max-height: 150px;
+  overflow-y: auto;
+  transition: max-height 0.2s ease-out;
+  flex-direction: column;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cookie-definition-expire-content .panel .cookie-definition-expire-content-panel-content {
+  display: flex;
+  padding: 10px 5px;
+  margin: 5px 0px;
+  border: 5px solid #eee;
+  border-radius: 5px;
+  flex-direction: column;
+  background-color: #eee;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cookie-definition-expire-content .panel .cookie-definition-expire-content-panel-content .cookie-definition-expire-content-panel-content-line {
+  display: flex;
+  justify-content: space-between;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cookie-definition-expire-content .panel .cookie-definition-expire-content-panel-content .cookie-definition-expire-content-panel-content-line .cookie-definition-expire-content-panel-content-line-cookie-name {
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cookie-definition-expire-content .panel .cookie-definition-expire-content-panel-content :nth-child(3) {
+  text-align: right;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .description {
+  width: 100%;
+  max-height: 300px;
+  overflow-y: auto;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .description p {
+  margin: 0;
+  text-align: justify;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cookies {
+  margin-left: 20px;
+  overflow: scroll;
+  height: 190px;
+  width: 150px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cookies h4 {
+  font-size: 13px;
+  font-weight: bold;
+  color: #ff8724;
+  margin-top: 0;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cookies span {
+  font-size: 12px;
+  font-weight: 300;
+  color: #000;
+  display: block;
+  overflow: hidden;
+  word-break: break-word;
+  margin-bottom: 4px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs label.tab {
+  font-weight: bold;
+  font-size: 12px;
+  width: 100%;
+  flex-grow: 1;
+  display: inline-block;
+  padding: 10px 5px;
+  vertical-align: top;
+  background-color: #eee;
+  cursor: pointer;
+  border-left: 10px solid #ccc;
+  white-space: wrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs label.tab:hover {
+  background-color: #fff;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs #tab-1:checked ~ .cs-popup-content-tabs-flex-tabs #tab-1-label {
+  background-color: #fff;
+  cursor: default;
+  border-left-color: #ff8724;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs #tab-1:checked ~ .cs-popup-content-tabs-flex-tabs #tab-1-panel {
+  max-height: 1000px;
+  padding: 10px 20px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs #tab-2:checked ~ .cs-popup-content-tabs-flex-tabs #tab-2-label {
+  background-color: #fff;
+  cursor: default;
+  border-left-color: #ff8724;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs #tab-2:checked ~ .cs-popup-content-tabs-flex-tabs #tab-2-panel {
+  max-height: 1000px;
+  padding: 10px 20px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs #tab-3:checked ~ .cs-popup-content-tabs-flex-tabs #tab-3-label {
+  background-color: #fff;
+  cursor: default;
+  border-left-color: #ff8724;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs #tab-3:checked ~ .cs-popup-content-tabs-flex-tabs #tab-3-panel {
+  max-height: 1000px;
+  padding: 10px 20px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs #tab-4:checked ~ .cs-popup-content-tabs-flex-tabs #tab-4-label {
+  background-color: #fff;
+  cursor: default;
+  border-left-color: #ff8724;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs #tab-4:checked ~ .cs-popup-content-tabs-flex-tabs #tab-4-panel {
+  max-height: 1000px;
+  padding: 10px 20px;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs #tab-5:checked ~ .cs-popup-content-tabs-flex-tabs #tab-5-label {
+  background-color: #fff;
+  cursor: default;
+  border-left-color: #ff8724;
+}
+#cs-seal-popup .cs-popup-content .cs-popup-content-tabs #tab-5:checked ~ .cs-popup-content-tabs-flex-tabs #tab-5-panel {
+  max-height: 1000px;
+  padding: 20px;
+}
+
+@media (max-width: 1024px) {
+  #cookieseal-banner .cookieseal-banner-body {
+    align-items: normal;
+    flex-direction: column;
+    gap: unset;
+  }
+  #cookieseal-banner p {
+    text-align: justify;
+    margin: 0 0 1em 0;
+  }
+  #cs-seal-popup .cs-popup-content {
+    width: 100%;
+  }
+  #cs-seal-popup .cs-popup-content button#cm-popup-allow-all {
+    margin: 0;
+  }
+  #cs-seal-popup .cs-popup-content button#cm-popup-save {
+    margin: 0;
+  }
+  #cs-seal-popup .cs-popup-content .cs-popup-content-tabs {
+    width: 100%;
+    background: #fff;
+  }
+  #cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .tab {
+    background: #fff;
+    border-bottom: 1px solid #ccc;
+  }
+  #cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .tab:last-of-type {
+    border-bottom: none;
+  }
+  #cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs label.tab {
+    width: 100%;
+  }
+  #cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel {
+    padding: 0;
+  }
+  #cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cookies {
+    display: none;
+  }
+  #cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cs-popup-content-tabs-flex-tabs-panel-tab-content .cs-popup-content-tabs-flex-tabs-panel-tab-content-header {
+    justify-content: space-between;
+  }
+  #cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cs-popup-content-tabs-flex-tabs-panel-tab-content .cs-popup-content-tabs-flex-tabs-panel-tab-content-header-switch-title.inactive {
+    color: #dcdcdc;
+    padding-left: 10px;
+  }
+  #cs-seal-popup .cs-popup-content .cs-popup-content-tabs .cs-popup-content-tabs-flex-tabs .cs-popup-content-tabs-flex-tabs-panel .cs-popup-content-tabs-flex-tabs-panel-tab-content .details .description {
+    width: 100%;
+  }
+}

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="hero">
+    <div class="nav">
+      <img src="./download.png" alt="logo" class="logo">
+      <button class="button1 ">Home </button>
+      <button class="button1 ">About </button>
+      <button class="button1 ">Menu </button>
+      <button class="button1 ">Reviews</button>
+      <button class="button1 "> contect </button>
+      <button  class="conect"> Contect Me </button>
+
+    </div>
+    <div class="text ">
+      <h1  class="h">Coffee Heaven</h1>
+      <p class="p" >Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore, repellendus! <br>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit, fugit! <br>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellendus, rem.</p>
+      <button class="button2">Book Now</button>
+      <button class="button2">View Menu</button>
+    </div>
+    </div>
+    <br>
+    <br>
+    <div class="about">
+      <div class="h1p"> 
+<h1 class="heading ">About Us</h1>
+<p class="paraghap">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Saepe, natus! <br>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Minus, saepe!</p>
+</div>
+<img src="./pexels-chevanon-302899.jpg" alt="img" class="img">
+    </div>
+    <br>
+    <hr>
+    <div class="section">
+      <h1 class="hh">Discover The Art Of Perfect Coffee.</h1>
+      <p class="pp">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laboriosam cumque <br>praesentium eaque ipsam provident minus, ullam placeat obcaecati ad accusantium.</p>
+      
+      <img src="./1_hbiwY6OezAJe_sErow97jw.jpg" alt="product" class="img1">
+      <img src="./images (24).jpg" alt="coffe " class="img1">
+      <img src="./coffee-206142_1280.jpg" alt=" coffe poder " class="img1">
+      <img src="./enjoy-a-beautifully-crafted-artistic-latte-coffee-adorned-with-a-delightful-floral-design-photo.jpeg" alt="coffe" class="img1">
+      <img src="./JavaPresse_Coffee_Company_00664_x330_16a8721c-d027-4b9a-bc55-387ac28f7e3d.webp" alt="coffe" class="img1">
+      <img src="./intro-1749599463.jpg" alt="coffe " class="img1">
+      <img src="./ingredient_cold-brew-coffee_1x1_6864ea6db7501ce009f4cf9e9b2982d6.jpg" alt="cold coffe " class="img1">
+      <img src="./images (1).jpg" alt="cold coffe" class="img1">
+      <img src="./pexels-ekrulila-2615323-678x1024.jpg" alt="cold coffe" class="img1">
+    </div>
+  
+</body>
+</html>
+
+
+
+
+css
+.hero{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ background:url("cotswold_blog_1300_x_750_px_1_00390d1a-31e1-4c68-8191-4126807830f9.webp") center/cover no-repeat;
+  height: 500px;
+  width: 100%;
+  position: relative;
+  flex-direction: column;
+}
+.nav{
+  position: absolute;
+  top: 0%;
+  display: flex;
+  justify-content:center ;
+  align-items: center;
+box-sizing: border-box;
+padding: 5px 10px;
+
+object-fit: cover;
+
+z-index: 10;
+
+  width: 100%;
+
+}
+.logo{
+position: relative;
+right: 340px;
+  height: 65px;
+  width: 65px;
+  float: right;
+}
+.button1{
+ 
+ background-color: transparent;
+ border: solid 2px rgb(94, 65, 5);
+ padding: 8px 15px ;
+ font-size: medium;
+ color: #ffd6a1;
+ border-radius: 5px;
+ margin: 5px;
+ 
+}
+.conect{
+   position: relative;
+   left: 330px;
+   font-size: large;
+   background-color: transparent;
+ border: solid 2px rgb(94, 65, 5) ;
+ color: #ffd6a1;
+ border-radius: 5px;
+
+
+}
+.text{
+ position: absolute;
+ left: 20px;
+ 
+
+}
+.hero{
+   color: #ffd6a1;
+   font-size: xx-large;
+}
+.p{
+color: #ffd6a1;
+font-size: medium;
+}
+.button2{
+  background-color: transparent;
+ border: solid 2px rgb(94, 65, 5);
+ padding: 8px 15px ;
+ font-size: medium;
+ color: #ffd6a1;
+ border-radius: 5px;
+}
+.about{
+  display: flex;
+  justify-content: space-between;
+  align-self: center;
+}
+.h1p{
+  margin-top: 100px;
+  margin-left: 50px;
+  color:rgb(94, 65, 5) ;
+}
+.img{
+ 
+  width: 600px;
+  border-radius: 8px;
+  border: solid 8px rgb(94, 65, 5);
+  margin-right: 30px ;
+}
+.heading{
+  font-size: 50px;
+}
+.paraghap{
+  font-size: 20px;
+}
+
+
+  
+.img1{
+ 
+  width: 400px;
+  height: 400px;
+  flex-wrap: wrap;
+  padding: 10px;
+  border-radius: 10px;
+  border: solid 3px rgb(94, 65, 5);
+}
+.hh{
+  text-align: center;
+   font-size: 40px;
+    color:rgb(94, 65, 5) ;
+}
+.pp{
+   font-size: 15px;
+    color:rgb(94, 65, 5) ;
+    text-align: center;
+}
